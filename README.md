@@ -6,6 +6,10 @@
 
 > **Платформа:** Windows 10/11 · **Язык интерфейса:** русский · **Версия:** 1.0.0 · **Лицензия:** MIT
 
+**[⬇ Скачать установщик (Windows)](https://github.com/Phantaplasm/pc-control-center/releases/latest)** ·
+[Портативная версия и ZIP-архивы](https://github.com/Phantaplasm/pc-control-center/releases/latest) ·
+[Исходный код](https://github.com/Phantaplasm/pc-control-center)
+
 ![Обзор системы](docs/screenshots/01-dashboard.png)
 
 ---
