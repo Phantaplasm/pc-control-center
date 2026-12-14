@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Логи приложения (создаются при запуске)
+pc_control_center.log
+pc_control_center_debug.log
+pc_control_center_crash.log
+
+# Служебные файлы IDE / ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
